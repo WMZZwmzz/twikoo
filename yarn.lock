@@ -824,9 +824,9 @@
     web-streams-polyfill "^4.0.0"
 
 "@cloudbase/cli@^3.3.0":
-  version "3.5.9"
-  resolved "https://registry.yarnpkg.com/@cloudbase/cli/-/cli-3.5.9.tgz#32ebf5574fd1b40e879bea740f80e73072c42802"
-  integrity sha512-x91+3xA48b+pLFOWdnt6L8PZOThVXPkMI6qV6MbMGmS3bCLj+5UKbMr8NvIOHq/Yxh1HwbqPKtKV3ww7U64RyQ==
+  version "3.6.3"
+  resolved "https://registry.yarnpkg.com/@cloudbase/cli/-/cli-3.6.3.tgz#0a7ed52ec8d41b93553ecba95f601b1cf37566f6"
+  integrity sha512-pWredQfZattv01tb6QJU8njzOqR5BGonxKMXmHPZNcTobNsFVCNLifb+5HXYC2ko/1odQYUrb9bxLTO7qsHkIw==
 
 "@cloudbase/js-sdk@^3.3.10":
   version "3.6.2"
